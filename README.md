@@ -1,6 +1,6 @@
-# How Gold Spike AI reviews a service website
+# How Gold Spike reviews a service website
 
-At [Gold Spike AI](https://goldspike.us/), we start with one job. Take a homeowner looking for an AC repair after hours.
+At [Gold Spike](https://goldspike.us/), we start with one job. Take a homeowner looking for an AC repair after hours.
 
 Can the homeowner find the right service, see when someone will call back and book a visit? Can the office trace that visit to the page that brought it in?
 
