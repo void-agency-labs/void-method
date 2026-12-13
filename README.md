@@ -1,19 +1,19 @@
-# VOID Method
+# How Gold Spike AI reviews a service website
 
-VOID starts with diagnosis before implementation.
+At [Gold Spike AI](https://goldspike.us/), we start with one job. Take a homeowner looking for an AC repair after hours.
 
-The core question is simple: can buyers and search systems find, understand, quote, and trust the business?
+Can the homeowner find the right service, see when someone will call back and book a visit? Can the office trace that visit to the page that brought it in?
 
 ## Method
 
-1. Map discovery.
-2. Test answer readiness.
-3. Build the content model.
-4. Ship and measure.
+1. Find the page a customer would open. Check the name, number, service area and hours.
+2. Follow the call and booking links on a phone. Record what reaches the office.
+3. Check the page source, rendered text, canonical URL and structured data against those facts.
+4. Fix the first failure, repeat the test and track booked jobs by source.
 
 ## Claim Boundary
 
-VOID does not guarantee placement in AI answers, local packs, snippets, rankings, or model outputs.
+A working link or a valid schema test cannot predict rankings or guarantee a citation in an AI answer.
 
 The work focuses on controllable inputs:
 
@@ -28,10 +28,6 @@ The work focuses on controllable inputs:
 
 ## Public Artifacts
 
-Public artifacts should help buyers inspect the method:
-
-- Checklists
-- Schema examples
-- Methodology notes
-- Sample report outlines
-- Evidence-boundary docs
+- [Check your own service page](https://goldspike.us/tools/technical-seo-audit-checklist)
+- [Inspect a sample monthly report](https://goldspike.us/work-monthly-report)
+- [Review how Atlas handles missing evidence](https://github.com/void-agency-labs/atlas-public-docs/blob/main/evidence-boundaries.md)
